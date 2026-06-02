@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KzX Ultimate Quiz - Đại Số Tuyến Tính</title>
+    <title>KzX Ultimate Quiz 3.0 - Chương 2 Full</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
@@ -31,17 +31,11 @@
     <nav class="sticky top-0 z-50 px-6 py-4 bg-white/80 backdrop-blur-md border-b border-slate-200">
         <div class="max-w-6xl mx-auto flex justify-between items-center">
             <button onclick="goHome()" class="group flex items-center space-x-3 text-left">
-                <div class="w-12 h-12 btn-kzx rounded-2xl flex items-center justify-center text-white shadow-lg">
-                    <i class="fa-solid fa-house-chimney group-hover:rotate-12 transition-transform"></i>
-                </div>
-                <div>
-                    <h1 class="font-extrabold text-xl tracking-tight text-slate-800">KzX <span class="kzx-gradient-text">Ultimate</span></h1>
-                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none">DNU IT 2.0</p>
-                </div>
+                <div class="w-12 h-12 btn-kzx rounded-2xl flex items-center justify-center text-white shadow-lg"><i class="fa-solid fa-house-chimney group-hover:rotate-12 transition-transform"></i></div>
+                <div><h1 class="font-extrabold text-xl tracking-tight text-slate-800">KzX <span class="kzx-gradient-text">Ultimate</span></h1><p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none">DNU IT 3.0</p></div>
             </button>
             <div id="quiz-info" class="hidden flex items-center bg-slate-50 px-4 py-2 rounded-xl border border-slate-200">
-                <i class="fa-solid fa-stopwatch text-secondary mr-2"></i>
-                <span id="timer-display" class="font-mono font-bold text-slate-700">00:00</span>
+                <i class="fa-solid fa-stopwatch text-secondary mr-2"></i><span id="timer-display" class="font-mono font-bold text-slate-700">00:00</span>
             </div>
         </div>
     </nav>
@@ -49,311 +43,126 @@
     <main class="max-w-6xl mx-auto px-4 py-12 min-h-[80vh] flex flex-col justify-center">
         <div id="home-screen" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center animate__animated animate__fadeIn">
             <div>
-                <span class="inline-block px-4 py-1 bg-blue-50 text-blue-600 rounded-full text-[10px] font-black uppercase tracking-widest mb-6">Database Ready 2026</span>
-                <h2 class="text-5xl font-black text-slate-900 mb-6 leading-tight">Chinh Phục <br><span class="kzx-gradient-text">Tuyến Tính</span></h2>
-                <p class="text-slate-500 text-lg mb-10 max-w-sm">Hệ thống trắc nghiệm thông minh tích hợp bản đồ câu hỏi và bộ lọc chương tùy chọn từ tài liệu DSTT.</p>
+                <span class="inline-block px-4 py-1 bg-blue-50 text-blue-600 rounded-full text-[10px] font-black uppercase tracking-widest mb-6">OneDrive Sync Complete</span>
+                <h2 class="text-5xl font-black text-slate-900 mb-6 leading-tight">Chinh Phục <br><span class="kzx-gradient-text">Chương 2 (Full)</span></h2>
+                <p class="text-slate-500 text-lg mb-10 max-w-sm">Hệ thống đầy đủ 20 câu hỏi nâng cao về Khả Nghịch & Hạng đã được đồng bộ hóa chính xác.</p>
                 <div class="flex flex-wrap gap-4">
-                    <button onclick="showChapterSelect()" class="btn-kzx text-white px-10 py-4 rounded-2xl font-black text-sm uppercase tracking-widest shadow-xl shadow-blue-100">Luyện Tập</button>
-                    <button onclick="startMode('exam')" class="bg-white border-2 border-slate-200 text-slate-700 hover:border-accent px-10 py-4 rounded-2xl font-black text-sm uppercase tracking-widest transition-all">Kiểm Tra (Mix đề)</button>
+                    <button onclick="startMode('practice')" class="btn-kzx text-white px-10 py-4 rounded-2xl font-black text-sm uppercase tracking-widest shadow-xl shadow-blue-100">Bắt Đầu Ôn Tập</button>
                 </div>
             </div>
-            <div class="flex justify-center">
-                <div class="glass-card p-10 rounded-[3rem] border-white/60 animate__animated animate__pulse animate__infinite animate__slow">
-                    <i class="fa-solid fa-brain text-8xl kzx-gradient-text opacity-80"></i>
-                </div>
-            </div>
-        </div>
-
-        <div id="chapter-screen" class="hidden max-w-2xl mx-auto w-full animate__animated animate__fadeIn">
-            <h3 class="text-2xl font-black text-slate-900 mb-2 uppercase text-center tracking-tight">Chọn Chương Ôn Tập</h3>
-            <p class="text-slate-500 text-sm text-center mb-8 font-medium">Chọn một nội dung cụ thể dưới đây để bắt đầu làm bài luyện tập.</p>
-            <div id="chapter-list-container" class="grid grid-cols-1 gap-4 mb-8">
-                </div>
-            <div class="text-center">
-                <button onclick="goHome()" class="px-6 py-3 rounded-xl font-bold text-slate-400 hover:bg-slate-200 transition-all uppercase tracking-widest text-[10px] border border-slate-200 bg-white">Quay lại</button>
-            </div>
+            <div class="flex justify-center"><div class="glass-card p-10 rounded-[3rem] border-white/60"><i class="fa-solid fa-layer-group text-8xl kzx-gradient-text"></i></div></div>
         </div>
 
         <div id="quiz-area" class="hidden max-w-5xl mx-auto w-full grid grid-cols-1 lg:grid-cols-3 gap-8 items-start animate__animated animate__fadeInUp">
             <div class="lg:col-span-2 w-full">
                 <div class="mb-6 flex items-center space-x-6">
-                    <div class="flex-1 h-3 bg-slate-200 rounded-full overflow-hidden">
-                        <div id="progress-bar" class="h-full btn-kzx w-0 transition-all duration-500"></div>
-                    </div>
-                    <span id="progress-text" class="text-xs font-black text-slate-400 whitespace-nowrap uppercase tracking-widest">0 / 0</span>
+                    <div class="flex-1 h-3 bg-slate-200 rounded-full overflow-hidden"><div id="progress-bar" class="h-full btn-kzx w-0 transition-all duration-500"></div></div>
+                    <span id="progress-text" class="text-xs font-black text-slate-400 uppercase tracking-widest">0 / 0</span>
                 </div>
                 <div class="glass-card rounded-[2.5rem] p-8 md:p-12 border-white mb-6">
-                    <div id="question-tag" class="text-[10px] font-black text-secondary tracking-[0.4em] uppercase mb-6 opacity-60">CHƯƠNG 1</div>
+                    <div id="question-tag" class="text-[10px] font-black text-secondary tracking-[0.4em] uppercase mb-6 opacity-60">CHƯƠNG 2</div>
                     <div id="question-content" class="text-xl font-bold text-slate-800 leading-snug mb-8 min-h-[100px] overflow-x-auto custom-scrollbar"></div>
                     <div id="options-container" class="grid grid-cols-1 gap-4"></div>
                 </div>
                 <div class="flex justify-between items-center">
-                    <button onclick="navigateQuestion(-1)" id="btn-prev" class="w-14 h-14 rounded-2xl bg-white border border-slate-200 text-slate-400 hover:text-slate-800 hover:border-slate-400 transition-all disabled:opacity-20 flex items-center justify-center"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button onclick="navigateQuestion(-1)" id="btn-prev" class="w-14 h-14 rounded-2xl bg-white border border-slate-200 text-slate-400 transition-all disabled:opacity-20"><i class="fa-solid fa-chevron-left"></i></button>
                     <div class="flex space-x-4">
-                        <button onclick="goHome()" class="px-6 py-4 rounded-2xl font-bold text-slate-400 hover:bg-slate-100 transition-all uppercase tracking-widest text-[10px]">Thoát</button>
-                        <button id="btn-next" onclick="navigateQuestion(1)" class="btn-kzx text-white px-10 py-4 rounded-2xl font-black text-xs uppercase tracking-widest shadow-xl">Câu Tiếp</button>
+                        <button onclick="goHome()" class="px-6 py-4 rounded-2xl font-bold text-slate-400 uppercase tracking-widest text-[10px]">Thoát</button>
+                        <button id="btn-next" onclick="navigateQuestion(1)" class="btn-kzx text-white px-10 py-4 rounded-2xl font-black text-xs uppercase tracking-widest shadow-xl">Tiếp Theo</button>
                     </div>
                 </div>
             </div>
             <div class="lg:col-span-1 w-full lg:sticky lg:top-28">
                 <div class="glass-card rounded-[2rem] p-6 border-white">
-                    <h3 class="text-xs font-black text-slate-400 uppercase tracking-widest mb-4 flex items-center justify-between">
-                        <span>Bản đồ câu hỏi</span>
-                        <span id="grid-stats" class="text-[10px] text-secondary">Đã làm: 0</span>
-                    </h3>
-                    <div id="question-grid" class="grid grid-cols-5 gap-2 max-h-[300px] overflow-y-auto pr-1 custom-scrollbar"></div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 grid grid-cols-2 gap-2 text-[10px] font-bold text-slate-400 uppercase tracking-wider">
-                        <div class="flex items-center space-x-2"><span class="w-3 h-3 rounded bg-white border border-slate-200 inline-block"></span> <span>Chưa làm</span></div>
-                        <div class="flex items-center space-x-2"><span class="w-3 h-3 rounded btn-kzx inline-block"></span> <span>Đã chọn</span></div>
-                    </div>
+                    <h3 class="text-xs font-black text-slate-400 uppercase tracking-widest mb-4 flex items-center justify-between"><span>Bản đồ câu hỏi</span><span id="grid-stats" class="text-[10px] text-secondary">0</span></h3>
+                    <div id="question-grid" class="grid grid-cols-4 gap-2 max-h-[300px] overflow-y-auto pr-1 custom-scrollbar"></div>
                 </div>
             </div>
         </div>
 
         <div id="result-screen" class="hidden text-center max-w-xl mx-auto animate__animated animate__zoomIn">
-            <div id="result-emoji" class="text-8xl mb-8">🚀</div>
-            <h2 class="text-4xl font-black text-slate-900 mb-4">Kết Quả Đạt Được</h2>
-            <p id="result-msg" class="text-slate-500 mb-12 font-medium">Hệ thống đã ghi nhận nỗ lực của bạn.</p>
+            <div class="text-8xl mb-8">🚀</div>
+            <h2 class="text-4xl font-black text-slate-900 mb-12 uppercase">Kết Quả</h2>
             <div class="grid grid-cols-3 gap-6 mb-12">
-                <div class="glass-card p-6 rounded-[2rem]"><p class="text-[10px] font-bold text-slate-400 mb-1 uppercase tracking-widest">Đúng</p><p id="res-correct" class="text-3xl font-black text-emerald-500">0</p></div>
-                <div class="glass-card p-6 rounded-[2rem]"><p class="text-[10px] font-bold text-slate-400 mb-1 uppercase tracking-widest">Sai</p><p id="res-wrong" class="text-3xl font-black text-rose-500">0</p></div>
-                <div class="glass-card p-6 rounded-[2rem]"><p class="text-[10px] font-bold text-slate-400 mb-1 uppercase tracking-widest">Điểm</p><p id="res-points" class="text-3xl font-black text-blue-500">0</p></div>
+                <div class="glass-card p-6 rounded-[2rem]"><p class="text-[10px] font-bold text-slate-400 uppercase">Đúng</p><p id="res-correct" class="text-3xl font-black text-emerald-500">0</p></div>
+                <div class="glass-card p-6 rounded-[2rem]"><p class="text-[10px] font-bold text-slate-400 uppercase">Sai</p><p id="res-wrong" class="text-3xl font-black text-rose-500">0</p></div>
+                <div class="glass-card p-6 rounded-[2rem]"><p class="text-[10px] font-bold text-slate-400 uppercase">Điểm</p><p id="res-points" class="text-3xl font-black text-blue-500">0</p></div>
             </div>
             <button onclick="goHome()" class="btn-kzx text-white px-14 py-5 rounded-2xl font-black text-xs uppercase tracking-widest shadow-2xl">Trở Về Home</button>
         </div>
     </main>
 
     <script>
-        const RAW_DATA = {
-            1: { title: "Ma trận & Định thức", questions: [
-                { q: "Ma trận chuyển vị của ma trận $A$ là ma trận có được bằng cách:", opts: ["Phần tử nằm ở hàng thứ $i$ cột thứ $j$ được đổi thành nằm ở hàng thứ $j$ cột thứ $i$", "Đổi hàng thành cột trong ma trận $A$", "Đổi cột thành hàng trong ma trận $A$", "Đổi hàng và cột trong ma trận $A$"], ans: 0 },
-                { q: "Cho các ma trận $A = [a_{ij}]_{m \\times n}$ và $B = [b_{ij}]_{n \\times m}$ với $m \\neq n$. Mệnh đề nào sau đây là **SAI**:", opts: ["$AB = BA$", "$AB$ là ma trận vuông cấp $m$", "$(AB)^t = B^t A^t$", "$A + B = B + A$"], ans: 0 },
-                { q: "Ma trận đơn vị là ma trận:", opts: ["Có số hàng bằng số cột và các phần tử trên đường chéo khác không.", "Có các phần tử trên đường chéo chính bằng 1, các phần tử còn lại bằng 0 và ma trận là vuông.", "Có tất cả các phần tử trên đường chéo khác 0, các phần tử còn lại đều bằng 0.", "Có tất cả các phần tử trên đường chéo khác 0, các phần tử còn lại đều bằng 0 và ma trận là vuông."], ans: 1 },
-                { q: "Trong các ma trận sau đây, ma trận nào là ma trận bậc thang?", opts: ["$\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 5 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$", "$\\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 0 & 0 & 0 \\end{pmatrix}$", "$\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 0 & 0 \\end{pmatrix}$", "$\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -2 \\\\ 0 & 0 & 0 \\end{pmatrix}$"], ans: 0 },
-                { q: "Cho hai ma trận $A$ và $B$, ta nói $A + B$ có được khi:", opts: ["Số cột của ma trận $A$ phải bằng số hàng của ma trận $B$ và ta cộng các vị trí tương ứng với nhau.", "$A, B$ có cùng kích thước và ta cộng các vị trí tương ứng với nhau.", "$A, B$ có cùng kích thước và ta lấy các phần tử trên các cột của ma trận $A$ cộng với các phần tử trên hàng của ma trận $A$.", "$A, B$ là các ma trận vuông cùng cấp."], ans: 1 },
-                { q: "Định thức của ma trận $A$ và $A^T$ có mối quan hệ gì?", opts: ["Bằng nhau", "Trái dấu nhau", "Nghịch đảo nhau", "Bằng nhau hoặc trái dấu nhau tùy trường hợp"], ans: 0 },
-                { q: "Định thức của ma trận chéo $\\begin{pmatrix} a & 0 \\\\ 0 & b \\end{pmatrix}$ là bao nhiêu?", opts: ["$a+b$", "$ab$", "$a-b$", "$a/b$"], ans: 1 },
-                { q: "Định thức của ma trận $\\begin{pmatrix} 0 & 2 \\\\ 0 & 3 \\end{pmatrix}$ là:", opts: ["0", "6", "-6", "3"], ans: 0 },
-                { q: "Định thức của ma trận $\\begin{pmatrix} 2 & 3 \\\\ 1 & 4 \\end{pmatrix}$ là:", opts: ["5", "8", "7", "11"], ans: 0 },
-                { q: "Định thức của ma trận nào sau đây bằng 0?", opts: ["$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$", "$\\begin{pmatrix} 2 & 4 \\\\ 1 & 2 \\end{pmatrix}$", "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$", "$\\begin{pmatrix} 3 & 1 \\\\ 1 & 3 \\end{pmatrix}$"], ans: 1 },
-                { q: "Cho $A = \\begin{pmatrix} -2 & 0 & 1 \\\\ 3 & 4 & 2 \\end{pmatrix}$ và $B = \\begin{pmatrix} 0 & 1 \\\\ -3 & 2 \\\\ 0 & -1 \\end{pmatrix}$. $A+B^T$ là:", opts: ["$\\begin{pmatrix} -2 & -3 & 1 \\\\ 4 & 6 & 1 \\end{pmatrix}$", "$\\begin{pmatrix} -2 & -3 & 1 \\\\ 4 & 6 & 5 \\end{pmatrix}$", "$\\begin{pmatrix} 0 & -3 & 0 \\\\ 4 & 6 & 5 \\end{pmatrix}$", "Không thể thực hiện"], ans: 0 },
-                { q: "Cho $A = \\begin{pmatrix} -2 & 1 & 1 \\\\ 4 & 0 & 1 \\end{pmatrix}$ và $B = \\begin{pmatrix} 0 & -3 \\\\ 1 & 1 \\\\ 2 & 0 \\end{pmatrix}$. $A.B$ là:", opts: ["$\\begin{pmatrix} 3 & 7 \\\\ 2 & -1 \\end{pmatrix}$", "$\\begin{pmatrix} -3 & 7 \\\\ 2 & -12 \\end{pmatrix}$", "$\\begin{pmatrix} 3 & 7 \\\\ 2 & -12 \\end{pmatrix}$", "$\\begin{pmatrix} 3 & 7 \\\\ -2 & -12 \\end{pmatrix}$"], ans: 2 },
-                { q: "Cho $A = \\begin{pmatrix} 1 & 2 \\\\ -2 & -1 \\\\ 0 & -3 \\end{pmatrix}$ và $B = \\begin{pmatrix} 1 & 3 \\\\ 5 & -1 \\end{pmatrix}$. $A.B$ là:", opts: ["$\\begin{pmatrix} 11 & 1 \\\\ -7 & -5 \\\\ -15 & 3 \\end{pmatrix}$", "$\\begin{pmatrix} 11 & -7 & -15 \\\\ 1 & -5 & 3 \\end{pmatrix}$", "$\\begin{pmatrix} 11 & 1 \\\\ -7 & -5 \\\\ 3 & -15 \\end{pmatrix}$", "Không tồn tại"], ans: 0 },
-                { q: "Phép toán: $\\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix} - 2\\begin{pmatrix} 5 & 2 & -3 \\\\ 4 & -1 & -4 \\end{pmatrix}$ là:", opts: ["$\\begin{pmatrix} -9 & -2 & 9 \\\\ -4 & 7 & 14 \\end{pmatrix}$", "$\\begin{pmatrix} 9 & -2 & 9 \\\\ -4 & 7 & 14 \\end{pmatrix}$", "$\\begin{pmatrix} 11 & -2 & 9 \\\\ -4 & 7 & 14 \\end{pmatrix}$", "$\\begin{pmatrix} -9 & -2 & -9 \\\\ -4 & 7 & 14 \\end{pmatrix}$"], ans: 0 },
-                { q: "Phép toán: $\\begin{pmatrix} 1 & 0 \\\\ 0 & -3 \\end{pmatrix}^2 + \\begin{pmatrix} 4 & 1 \\\\ -2 & 0 \\end{pmatrix}$ là:", opts: ["$\\begin{pmatrix} 5 & 1 \\\\ -2 & 9 \\end{pmatrix}$", "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 9 \\end{pmatrix}$", "$\\begin{pmatrix} 5 & 0 \\\\ 0 & 9 \\end{pmatrix}$", "$\\begin{pmatrix} 5 & 1 \\\\ -2 & -9 \\end{pmatrix}$"], ans: 0 },
-                { q: "Cho $A$ vuông cấp 3 có $\\det(A) = 3$. $\\det(2A)$ là:", opts: ["6", "24", "54", "-6"], ans: 1 },
-                { q: "Phát biểu SAI? Định thức KHÔNG đổi nếu ta:", opts: ["Chuyển vị ma trận", "Thay 1 dòng bằng bội dòng khác cộng nó", "Thay cột 1 bằng tổng các cột", "Chuyển vị trí 2 dòng khác nhau"], ans: 3 },
-                { q: "Cho $A = \\begin{pmatrix} 1 & 1 & m \\\\ 1 & 2 & 0 \\\\ 1 & 1 & 2 \\end{pmatrix}$. $\\det(A) < 0$ khi:", opts: ["$m < 2$", "$m > 2$", "$m < 3$", "$m > 4$"], ans: 1 },
-                { q: "Cho $A = \\begin{pmatrix} 2 & -1 & 0 \\\\ 3 & 1 & 4 \\\\ 1 & -3 & m \\end{pmatrix}$. $\\det(A) = 5$ khi:", opts: ["$m = -5$", "$m = -3$", "$m = 5$", "$m = 4$"], ans: 1 },
-                { q: "Tính định thức ma trận $A = \\begin{pmatrix} 1 & w^2 & w \\\\ 1 & 1 & -w^2 \\\\ 0 & w & 1 \\end{pmatrix}$ với $w^3=1, w \\neq 1$:", opts: ["-1", "2", "-2", "3"], ans: 1 }
-            ]},
-            2: { title: "Khả nghịch & Hạng của Ma trận", questions: [
-                { q: "Ma trận vuông $A$ khả nghịch khi:", opts: ["$\\det(A) = 0$", "$\\det(A) \\neq 0$", "$\\det(A) = 1$", "$\\det(A) = -1$"], ans: 1 },
-                { q: "Hạng của ma trận $A$ là 3, điều gì đúng?", opts: ["Có nhiều nhất 3 hàng/cột", "Có ít nhất 3 hàng hoặc 3 cột", "Có ít nhất 3 hàng và 3 cột", "Có nhiều nhất 3 hàng hoặc 3 cột"], ans: 1 },
-                { q: "Ma trận nào có nghịch đảo?", opts: ["Vuông hạng 0", "Vuông hạng bằng số hàng/cột", "Không vuông", "Vuông $\\det=0$"], ans: 1 },
-                { q: "Nếu $A, B$ vuông khả nghịch, $(AB)^{-1}$ bằng:", opts: ["$A^{-1}B^{-1}$", "$B^{-1}A^{-1}$", "$(AB)^t$", "Không tồn tại"], ans: 1 },
-                { q: "Một ma trận vuông $A$ khả nghịch khi nào?", opts: ["Khi hạng của $A$ bằng 0", "Khi hạng của $A$ nhỏ hơn số hàng của nó", "Khi hạng của $A$ bằng số hàng của nó", "Khi hạng của $A$ bằng số cột của nó"], ans: 2 },
-                { q: "Hạng của $A = \\begin{pmatrix} 1 & -2 & 3 & 4 \\\\ -2 & 4 & -6 & 8 \\\\ -1 & 2 & -3 & 12 \\end{pmatrix}$ là:", opts: ["4", "3", "2", "1"], ans: 2 },
-                { q: "Cho ma trận $A = \\begin{bmatrix} 1 & -2 & 3 \\\\ -2 & 4 & -6 \\\\ 2 & -4 & 6 \\end{bmatrix}$. Khẳng định nào đúng?", opts: ["Hạng của $A$ bằng 1.", "$A$ có ma trận nghịch đảo", "Định thức của $A$ bằng 2.", "Hạng của $A$ bằng 2."], ans: 0 },
-                { q: "Cho ma trận $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & r-2 & 2 \\\\ 0 & s-1 & r+2 \\\\ 0 & 0 & 3 \\end{bmatrix}$. Tìm $r, s$ để hạng $A$ bằng 2?", opts: ["$r = 2$ và $s = 1$", "$r \\neq 2$ và $s = 1$", "$r = 2$ và $s \\neq 1$", "$r \\neq 2$ và $s \\neq 1$"], ans: 0 },
-                { q: "Cho ma trận $A = \\begin{bmatrix} 2 & 1 & m \\\\ 3 & 5 & 0 \\\\ m & 0 & 0 \\end{bmatrix}$. Khẳng định nào đúng?", opts: ["$\\det(A) > 0$ khi $m > 0$.", "Hạng của $A$ luôn bằng 3.", "$A$ có ma trận nghịch đảo với mọi $m$.", "$A$ có ma trận nghịch đảo khi $m = 2$."], ans: 3 },
-                { q: "Phát biểu nào sau đây là ĐÚNG?", opts: ["$\\det(k.A) = k.\\det(A)$ với mọi số thực $k$.", "Hạng của ma trận bất kì luôn là số nguyên âm.", "$r(A) = r(4.A)$ với $A$ là ma trận bất kì.", "Nếu $AB = AC$ thì $B = C$ với mọi ma trận $B, C$."], ans: 2 },
-                { q: "Giá trị $m$ để $A = \\begin{pmatrix} 1 & 2 & -1 & 1 \\\\ 1 & -1 & 0 & 3 \\\\ 3 & 3 & -2 & m \\end{pmatrix}$ hạng 2 là:", opts: ["3", "$m \\neq 6$", "$m \\neq 5$", "5"], ans: 3 },
-                { q: "Giá trị $m$ để ma trận $A = \\begin{bmatrix} 2 & 1 & 3 & -1 \\\\ 0 & 2 & 1 & 2 \\\\ 0 & 0 & m^2-4 & m+2 \\\\ 0 & 0 & 0 & m \\end{bmatrix}$ có hạng bằng 2 là:", opts: ["$m = 0$", "$m = 0$ và $m = -2$", "$m = 0, m = 2$ và $m = -2$", "$m \\neq \\pm 2$"], ans: 2 },
-                { q: "Cho ma trận $A = \\begin{bmatrix} 1 & 1 & 2 & 2 \\\\ 2 & 2 & 3 & 3 \\\\ -1 & -1 & 0 & 0 \\\\ 3 & 3 & 4 & 4 \\end{bmatrix}$, tìm $r(A)$:", opts: ["1", "2", "3", "4"], ans: 1 },
-                { q: "Ma trận nào sau đây là ma trận bậc thang dòng?", opts: ["$\\begin{bmatrix} 1 & 0 & 2 & 3 \\\\ 0 & 0 & 1 & 1 \\\\ 0 & 0 & 1 & 0 \\end{bmatrix}$", "$\\begin{bmatrix} 1 & 0 & 2 & 3 \\\\ 0 & 0 & 1 & 1 \\\\ 0 & 1 & 1 & 0 \\end{bmatrix}$", "$\\begin{bmatrix} 1 & 0 & 2 & 3 \\\\ 0 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 1 \\end{bmatrix}$", "$\\begin{bmatrix} 1 & 0 & 2 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$"], ans: 3 },
-                { q: "Cho $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 1 & -2 & 2 \\end{pmatrix}$. Tìm $\\text{rank}(A)$.", opts: ["$\\text{rank}(A) = 2$", "$\\text{rank}(A) = 3$", "$\\text{rank}(A) = 1$", "$\\text{rank}(A) = 0$"], ans: 1 },
-                { q: "Giá trị $m$ để $A = \\begin{pmatrix} 1 & 1 & -2 \\\\ 0 & 1 & -1 \\\\ 0 & m & -1 \\end{pmatrix}$ khả nghịch:", opts: ["$m \\neq 1$", "$m \\neq -1$", "1", "-1"], ans: 0 },
-                { q: "Tìm tất cả tham số $a$ để $A = \\begin{pmatrix} 2 & -1 & a \\\\ 1 & a & -1 \\\\ 2 & -2 & 2 \\end{pmatrix}$ KHÔNG khả nghịch:", opts: ["$a = 0$ hoặc $a = 1$", "$a \\neq 0, a \\neq 1$", "$a = 0$ hoặc $a = 2$", "$a \\neq 1, a \\neq 2$"], ans: 0 },
-                { q: "Ma trận nghịch đảo của $\\begin{pmatrix} 3 & 3 & 8 \\\\ 2 & 5 & 0 \\\\ 1 & 2 & 1 \\end{pmatrix}$ là:", opts: ["$\\begin{bmatrix} -40 & 13 & 5 \\\\ 16 & -5 & -2 \\\\ 9 & -3 & -1 \\end{bmatrix}$", "$\\begin{bmatrix} 5 & 13 & -40 \\\\ -2 & -5 & 16 \\\\ -1 & -3 & 9 \\end{bmatrix}$", "$\\begin{bmatrix} 40 & -13 & -5 \\\\ -16 & 5 & 2 \\\\ -9 & 3 & 1 \\end{bmatrix}$", "Đáp án khác"], ans: 1 },
-                { q: "Ma trận nghịch đảo của ma trận $\\begin{bmatrix} 1 & 2 & 1 \\\\ 2 & 5 & 0 \\\\ 3 & 3 & 8 \\end{bmatrix}$ là:", opts: ["$\\begin{bmatrix} 40 & -13 & -5 \\\\ -16 & 5 & 2 \\\\ -9 & 3 & 1 \\end{bmatrix}$", "$\\begin{bmatrix} -40 & 16 & 9 \\\\ 13 & -5 & -3 \\\\ 5 & -2 & -1 \\end{bmatrix}$", "$\\begin{bmatrix} -40 & 13 & 5 \\\\ 16 & -5 & -2 \\\\ 9 & -3 & -1 \\end{bmatrix}$", "Đáp án khác"], ans: 2 },
-                { q: "Tìm ma trận nghịch đảo của $C = \\begin{pmatrix} 1 & 2 & 1 \\\\ 2 & 3 & 4 \\\\ 3 & 5 & 6 \\end{pmatrix}$.", opts: ["$C^{-1} = \\begin{pmatrix} 2 & 7 & 5 \\\\ 0 & 3 & -2 \\\\ 1 & 1 & -1 \\end{pmatrix}$", "$C^{-1} = \\begin{pmatrix} -2 & 0 & 1 \\\\ -7 & 3 & 1 \\\\ 5 & -2 & -1 \\end{pmatrix}$", "$C^{-1} = \\begin{pmatrix} -2 & -7 & 5 \\\\ 0 & 3 & -2 \\\\ 1 & 1 & -1 \\end{pmatrix}$", "$C^{-1} = \\begin{pmatrix} 2 & 0 & -1 \\\\ 7 & -3 & -1 \\\\ -5 & 2 & 1 \\end{pmatrix}$"], ans: 1 }
-            ]},
-            3: { title: "Hệ phương trình tuyến tính", questions: [
-                { q: "Cho hệ phương trình $\\begin{cases} x_1 - 2x_2 + x_3 + 2x_4 = 5 \\\\ x_1 + 2x_2 + x_3 + x_4 = 2 \\\\ x_1 - x_2 - x_3 - 5 = 0 \\end{cases}$. Ma trận hệ số của hệ là:", opts: ["$\\begin{bmatrix} 1 & -2 & 1 & 2 \\\\ 1 & 2 & 3 & 1 \\\\ 1 & -1 & -1 & -5 \\end{bmatrix}$", "$\\begin{bmatrix} 1 & -2 & 1 & 2 \\\\ 1 & 2 & 3 & 1 \\\\ 1 & -1 & -1 & 0 \\end{bmatrix}$", "$\\begin{bmatrix} 1 & -2 & 1 & 2 \\\\ 1 & 2 & 3 & 1 \\\\ 1 & -1 & -1 & -8 \\end{bmatrix}$", "$\\begin{bmatrix} 1 & -2 & 1 & 2 \\\\ 1 & 2 & 3 & 1 \\\\ 1 & -1 & 1 & 0 \\end{bmatrix}$"], ans: 1 },
-                { q: "Công thức nghiệm hệ $AX=B$ với $\\det(A) \\neq 0$ là:", opts: ["$X = B A^{-1}$", "$X = B/\\det$", "$X = A^{-1}B$", "$X = AB^{-1}$"], ans: 2 },
-                { q: "Hệ nào sau đây là hệ phương trình tuyến tính? $(I)\\begin{cases} x+2y=3 \\\\ x-3y=5 \\end{cases}$, $(II)\\begin{cases} x+2y^2=-2 \\\\ x-3y=7 \\end{cases}$, $(III)\\begin{cases} 2x+5y=\\sqrt{2} \\\\ x+7y=\\sqrt{5} \\end{cases}$", opts: ["Chỉ có I", "I và III", "I, II và III", "I và II"], ans: 1 },
-                { q: "Hệ $AX=B$ vô nghiệm khi:", opts: ["$r(A) = r(\\overline{A})$", "$r(A) \\neq r(\\overline{A})$", "$A$ vuông", "$B=0$"], ans: 1 },
-                { q: "Xét hệ $AX=B$ với $A$ là ma trận cấp $3 \\times 4$ và $r(A)=3$. Mệnh đề nào sau đây ĐÚNG?", opts: ["Hệ có vô số nghiệm.", "Hệ có nghiệm duy nhất.", "Hệ vô nghiệm.", "Không thể kết luận."], ans: 0 },
-                { q: "Cho hệ $\\begin{cases} x_1 + 2x_2 + x_3 = 1 \\\\ 2x_1 + 5x_2 + 3x_3 = 5 \\\\ 3x_1 + 7x_2 + m^2x_3 = 6 \\end{cases}$. Tìm $m$ để hệ có vô số nghiệm?", opts: ["$m = 2$", "$m = \\pm 2$", "$m \\neq \\pm 2$", "$m = -2$"], ans: 1 },
-                { q: "Cho hệ $\\begin{cases} x_1 + 2x_2 - 2x_3 = 2 \\\\ 2x_1 + 4x_2 - 5x_3 = 5 \\\\ 3x_1 + 6x_2 - mx_3 = 7 \\end{cases}$. Tìm $m$ để hệ có nghiệm?", opts: ["$m = 7$", "$m = -7$", "$m = 6$", "$m = -6$"], ans: 0 },
-                { q: "Hệ phương trình $\\begin{cases} (2m+1)x_1 + (2+m)x_2 = 3m \\\\ x_1 + mx_2 = m \\end{cases}$ vô nghiệm khi và chỉ khi:", opts: ["$m = 1$", "$m = 2$", "$m = 0$", "$m = -1$"], ans: 3 },
-                { q: "Cho hệ $\\begin{cases} x_1 + 2x_2 + x_3 = 1 \\\\ 2x_1 + 5x_2 + 3x_3 = 5 \\\\ 3x_1 + 7x_2 + m^2x_3 = 6 \\end{cases}$. Tìm $m$ để hệ có nghiệm duy nhất?", opts: ["$m = 2$", "$m = \\pm 2$", "$m \\neq \\pm 2$", "$m = -2$"], ans: 2 },
-                { q: "Cho hệ phương trình $\\begin{cases} mx + y = 1 \\\\ x + my = m \\end{cases}$. Khẳng định nào sau đây đúng?", opts: ["Hệ có nghiệm duy nhất khi $m \\neq 1$.", "Hệ vô nghiệm khi $m = -1$", "Hệ có nghiệm khi và chỉ khi $m \\neq \\pm 1$.", "Hệ có nghiệm với mọi $m$."], ans: 3 },
-                { q: "Cho hệ phương trình $\\begin{cases} 3x - y + 2z = 1 \\\\ -2x - 3y - 2z = 0 \\\\ 7x - 4y + 3z = m \\end{cases}$. Khẳng định nào sau đây đúng?", opts: ["Hệ có duy nhất 1 nghiệm $\\forall m$.", "Hệ vô nghiệm $\\forall m$.", "Hệ có duy nhất 1 nghiệm khi $m=0$", "Hệ vô số nghiệm khi $m=0$"], ans: 0 },
-                { q: "Giá trị $m$ để hệ $\\begin{cases} x+2y-4z=m \\\\ -3x+5y-z=3 \\\\ -4x-4y+8z=-2 \\end{cases}$ vô số nghiệm:", opts: ["$m=1$", "$m=-2$", "$m=2$", "$m=-1$"], ans: 0 },
-                { q: "Giá trị $a$ để hệ $\\begin{cases} 2x-y+az=2 \\\\ x+ay-z=-1 \\\\ x-y+z=3 \\end{cases}$ vô số nghiệm:", opts: ["$a = 0$", "$a = 0$ hoặc $a = 1$", "$a = 1$", "Không tồn tại"], ans: 0 },
-                { q: "Giá trị $a$ để hệ $\\begin{cases} 2x-y+az=2 \\\\ x+ay-z=-1 \\\\ x-y+z=3 \\end{cases}$ vô nghiệm:", opts: ["0", "0 hoặc 1", "1", "Không tồn tại"], ans: 2 },
-                { q: "Xác định tham số $a$ để hệ sau vô nghiệm: $\\begin{cases} x + ay + z = 3 \\\\ ax + ay = 2 \\\\ x + y + 2z = 4 \\end{cases}$", opts: ["$a=0$", "$a=0$ hoặc $a=1$", "$a=1$", "Không tồn tại"], ans: 0 },
-                { q: "Giải hệ phương trình: $\\begin{cases} x_1 - x_2 + 2x_3 = 0 \\\\ 2x_1 - 2x_2 + 5x_3 = 1 \\\\ 3x_1 - 2x_2 + 6x_3 = 2 \\end{cases}$", opts: ["$x_1=0, x_2=2, x_3=1$", "$x_1=1, x_2=3, x_3=0$", "$x_1=-2, x_2=0, x_3=1$", "Hệ vô nghiệm"], ans: 0 },
-                { q: "Cho $x,y$ thỏa hệ $\\begin{cases} 2x - 3y + z = -7 \\\\ x + 4y + 2z = -1 \\\\ x - 4y = -5 \\end{cases}$. Tính $t = x^2 + y^2$.", opts: ["$t=2$", "$t=1$", "$t=0$", "$t=4$"], ans: 0 },
-                { q: "Hệ phương trình thuần nhất nào có nghiệm không tầm thường? $(1)\\begin{cases} x+y-3z=0 \\\\ x+2y=0 \\\\ y-2z=0 \\end{cases}, (2)\\begin{cases} -x+3y-3z=0 \\\\ 3x-2y+5z=0 \\end{cases}$", opts: ["(2) và (3)", "(1), (2) và (3)", "(1) và (2)", "Chỉ có (2)"], ans: 0 },
-                { q: "Giải hệ phương trình: $\\begin{cases} x_1 + 2x_2 + 2x_4 + 3x_5 = 0 \\\\ x_3 + 3x_4 + 2x_5 = 0 \\\\ x_3 + 4x_4 - x_5 = 0 \\\\ x_5 = 0 \\end{cases}$", opts: ["$x_1 = -2t, x_2 = t, x_3=x_4=x_5=0$", "$x_1 = -2t, x_2=x_3=x_4=x_5=0$", "$x_1 = -3t, x_2 = t, x_3=0$", "Đáp án khác"], ans: 0 },
-                { q: "Cho hệ phương trình tuyến tính: $\\begin{cases} x_1 + mx_2 = 0 \\\\ x_1 + 3nx_2 = 0 \\end{cases}$. Khẳng định nào ĐÚNG?", opts: ["Hệ có nghiệm không tầm thường khi $m=3n$.", "Hệ có nghiệm duy nhất khi $m=3n$.", "Hệ có vô số nghiệm khi $m \\neq 3n$.", "Hệ vô nghiệm khi $m>0$."], ans: 0 }
-            ]},
-            4: { title: "Không gian Vectơ", questions: [
-                { q: "Trong $\\mathbb{R}^3$, $v_1=(1,2,-3), v_2=(-2,1,4)$. $v=-v_1+2v_2$ là:", opts: ["(-5,0,-7)", "(-5,0,11)", "(-5,1,11)", "(-5,0,-11)"], ans: 1 },
-                { q: "Khẳng định nào sau đây là SAI?", opts: ["Không gian $\\mathbb{R}^3$ có duy nhất 1 không gian con số chiều bằng 3.", "Không gian $\\mathbb{R}^3$ có duy nhất 1 không gian con số chiều bằng 2.", "Không gian $\\mathbb{R}^3$ có duy nhất 1 không gian con số chiều bằng 0.", "Không gian $\\mathbb{R}^3$ có nhiều cơ sở."], ans: 1 },
-                { q: "Cho $u=(3,3,6), v=(4,4,3), w=(-6,3,3), x=(41,5,12)$. Tìm $a$ để $x=au+bv+cw$:", opts: ["1", "-3", "3", "-1"], ans: 2 },
-                { q: "Cho $x = au + bv$ với $u = (2, -4), v = (12, 6), x = (-26, -38)$. Tìm $a + b$.", opts: ["5", "2", "-3", "-8"], ans: 1 },
-                { q: "Tìm $a$ để $[5,3,a]$ thuộc hệ sinh $\\{[3,2,0], [1,0,3]\\}$:", opts: ["1.5", "1", "2", "-1"], ans: 0 },
-                { q: "Giá trị $k$ để hệ $\\{v_1=(-1,1,1), v_2=(1,1,1), v_3=(1,-1,k)\\}$ tạo thành cơ sở $\\mathbb{R}^3$ là:", opts: ["$k \\neq -2$", "$k \\neq -1$", "$k \\neq 0$", "$k \\neq 1$"], ans: 1 },
-                { q: "Tập hợp nào sau đây là một cơ sở của không gian $\\mathbb{R}^2$?", opts: ["$S = \\{(1,1), (2,2)\\}$", "$S = \\{(1,1), (2,1)\\}$", "$S = \\{(1,2), (-2,-4)\\}$", "$S = \\{(-1,-1), (2,2)\\}$"], ans: 1 },
-                { q: "Hạng của hệ vectơ $\\{(1,-2,3), (-2,3,4), (-1,1,7)\\}$ là:", opts: ["0", "2", "1", "3"], ans: 1 },
-                { q: "Hệ vectơ nào sau đây là một cơ sở của không gian $\\mathbb{R}^3$?", opts: ["$(1,0,-1); (2,3,1); (1,1,0)$", "$(1,1,1); (0,1,1)$", "$(1,1,-1); (1,0,2); (1,1,0)$", "$(1,1,2); (0,1,1); (2,2,4)$"], ans: 2 },
-                { q: "Hạng của hệ vectơ $\\{u_1 = (2, 1, 3, 8), u_2 = (1, 0, 1, 0), u_3 = (0, 5, 0, 7), u_4 = (0, 4, -1, -1)\\}$ là:", opts: ["1", "2", "3", "4"], ans: 2 },
-                { q: "Trong $\\mathbb{R}^3$, cho $v=(2,m,1); v_1=(0,2,3); v_2=(1,5,2)$. Tìm $m$ để $v$ là tổ hợp tuyến tính của $v_1, v_2$:", opts: ["$m=1$", "$m=2$", "$m=8$", "$m=4$"], ans: 2 },
-                { q: "Giá trị $m$ để hệ $\\{u=(1,1,1); v=(m,1,1); w=(2,m,-1)\\}$ độc lập tuyến tính là:", opts: ["$m=1$", "$m \\neq -1$", "$m \\neq -1$ hoặc $m \\neq 1$", "$m \\neq -1$ và $m \\neq 1$"], ans: 3 },
-                { q: "Giá trị $m$ để hệ $\\{u=(m,-1,-1), v=(-1,m,-1), w=(-1,-1,m)\\}$ phụ thuộc tuyến tính là:", opts: ["$m=-2$", "$m=-1$", "$m=-1$ hoặc $m=2$", "$m \\neq 2$ và $m \\neq -1$"], ans: 2 },
-                { q: "Trong $\\mathbb{R}^3$, cho $v = (0, 8, -4)$ và cơ sở $S = \\{(1,0,0); (1,-4,0); (0,0,4)\\}$. Hãy tìm $[v]_S$?", opts: ["$[v]_S = [0, 2, -4]^T$", "$[v]_S = [2, -2, -1]^T$", "$[v]_S = [0, 8, -4]^T$", "Đáp án khác"], ans: 1 },
-                { q: "Trong $\\mathbb{R}^3$, cho cơ sở $A$ và vectơ $x$ có tọa độ đối với cơ sở $A$ là $(8,-3,2)$. Tìm $x$ nếu biết cơ sở $A$:", opts: ["(8,-3,2)", "(7,3,1)", "(7,4,2)", "(8,2,1)"], ans: 1 }
-            ]},
-            5: { title: "Ánh xạ tuyến tính, Trị riêng & Vectơ riêng", questions: [
-                { q: "Cho ánh xạ tuyến tính $T: \\mathbb{R}^3 \\to \\mathbb{R}^3$ có ma trận $\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 0 & 0 & 1 \\end{pmatrix}$. $T(1,1,1)$ là:", opts: ["(6,5,1)", "(1,1,1)", "(6,4,1)"], ans: 0 },
-                { q: "Vectơ $x = (2, -2)$ là vectơ riêng của $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 0 \\end{pmatrix}$ ứng với trị riêng:", opts: ["$\\lambda = 1$", "$\\lambda = 0$", "$\\lambda = -1$", "$\\lambda = 2$"], ans: 1 },
-                { q: "Cho ánh xạ $T: \\mathbb{R}^2 \\to \\mathbb{R}^2$ xác định bởi $T(x,y) = (2x, 3y)$. Ma trận của T là:", opts: ["$\\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}$", "$\\begin{pmatrix} 2 & 3 \\\\ 0 & 0 \\end{pmatrix}$", "$\\begin{pmatrix} 2 & 0 \\\\ 3 & 0 \\end{pmatrix}$", "$\\begin{pmatrix} 0 & 2 \\\\ 0 & 3 \\end{pmatrix}$"], ans: 0 },
-                { q: "Vectơ riêng của ma trận $A = \\begin{pmatrix} 27 & -5 \\\\ -5 & 3 \\end{pmatrix}$ ứng với trị riêng $\\lambda = 2$ là:", opts: ["$x = (5t, t)$", "$x = (t, 5t)$", "$x = (t, 5t), t \\neq 0$", "$x = (-t, 5t)$"], ans: 2 },
-                { q: "Trị riêng của $\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 5 & 3 \\\\ 0 & 0 & -4 \\end{pmatrix}$ là:", opts: ["1, 5, -4", "0, 5, -4", "1, 3, 5", "1, 3, -4"], ans: 0 },
-                { q: "$\\lambda = 1$ là trị riêng của ma trận nào dưới đây?", opts: ["$\\begin{pmatrix} -1 & 2 \\\\ 3 & 4 \\end{pmatrix}$", "$\\begin{pmatrix} -3 & 0 \\\\ -1 & 4 \\end{pmatrix}$", "$\\begin{pmatrix} 3 & 0 \\\\ 0 & 1 \\end{pmatrix}$", "$\\begin{pmatrix} 0 & 0 \\\\ -1 & 3 \\end{pmatrix}$"], ans: 2 },
-                { q: "Trị riêng của $\\begin{pmatrix} 1 & 1 \\\\ 12 & 5 \\end{pmatrix}$ là:", opts: ["-1, 7", "1, 7", "1, -7", "-1, -7"], ans: 0 },
-                { q: "Những ma trận nào sau đây có cùng tập trị riêng? $A = \\begin{pmatrix} 1 & 7 \\\\ 0 & 2 \\end{pmatrix}; B = \\begin{pmatrix} 2 & 0 \\\\ -1 & 1 \\end{pmatrix}$", opts: ["A và B", "B và C", "A và C", "Cả ba ma trận"], ans: 0 },
-                { q: "Trị riêng của ánh xạ $f(x_1, x_2) = (2x_1 + 3x_2, 5x_2)$ là:", opts: ["$\\lambda_1 = 2, \\lambda_2 = 5$", "$\\lambda_1 = 3, \\lambda_2 = 5$", "$\\lambda_1 = 1, \\lambda_2 = 0$", "$\\lambda_1 = 2, \\lambda_2 = 3$"], ans: 0 },
-                { q: "Vectơ riêng của ma trận $A = \\begin{pmatrix} 1 & -12 \\\\ -1 & 5 \\end{pmatrix}$ ứng với trị riêng $\\lambda = -1$ là:", opts: ["$x = (6t, t), t \\neq 0$", "$x = (t, 6t)$", "$x = (t, 7t)$", "Đáp án khác"], ans: 0 },
-                { q: "Vectơ riêng của ma trận $A = \\begin{pmatrix} 1 & 5 \\\\ 0 & 3 \\end{pmatrix}$ ứng với trị riêng $\\lambda = 1$ là:", opts: ["$x = (t, 0), t \\neq 0$", "$x = (t, 0)$", "$x = (-t, 3t)$", "Đáp án khác"], ans: 0 },
-                { q: "Vectơ riêng của $\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$ ứng $\\lambda=-1$ là:", opts: ["$x = (t, -t), t \\neq 0$", "t thuộc R", "0, t", "t, 0"], ans: 0 },
-                { q: "Vectơ riêng của ma trận $A = \\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ ứng với trị riêng $\\lambda = 0$ là:", opts: ["$x = (0, \\alpha, \\beta)$", "$x = (0, \\alpha, \\beta), \\alpha, \\beta \\neq 0$", "$x = (0, \\alpha, \\beta), \\alpha^2+\\beta^2>0$", "$x = (\\alpha, \\beta, \\gamma), \\alpha,\\beta,\\gamma \\neq 0$"], ans: 3 },
-                { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & 1 & 0 \\\\ 7 & 2 & 1 \\end{pmatrix}$. Ứng với trị riêng $\\lambda = 1$, ma trận $A$ có bao nhiêu vectơ riêng độc lập tuyến tính?", opts: ["1", "2", "3", "0"], ans: 0 },
-                { q: "Cho ánh xạ $T(x,y,z) = (x-y, y-z, z-x)$. Ma trận của ánh xạ tuyến tính T là:", opts: ["$\\begin{pmatrix} 1 & -1 & 0 \\\\ 0 & 1 & -1 \\\\ -1 & 0 & 1 \\end{pmatrix}$", "$\\begin{pmatrix} 1 & -1 & 0 \\\\ 0 & -1 & 1 \\\\ -1 & 0 & 1 \\end{pmatrix}$", "$\\begin{pmatrix} 1 & -1 & 0 \\\\ 0 & 1 & -1 \\\\ 1 & 0 & -1 \\end{pmatrix}$", "Đáp án khác"], ans: 0 }
-            ]}
-        };
+        // BỘ DỮ LIỆU ĐẦY ĐỦ 20 CÂU CHƯƠNG 2 TỪ TRONG FILE WORD VÀ HÌNH ẢNH
+        const RAW_DATA = [
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 2 & m \\\\ 2 & 1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$. Tìm m để ma trận $A$ khả nghịch.", opts: ["$m \\neq -1$", "$m \\neq 1$", "$m = -1$", "$m = 1$"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 5 & 1 \\\\ 3 & 7 & m \\end{pmatrix}$. Tìm m để ma trận $A$ khả nghịch.", opts: ["$m \\neq 4$", "$m \\neq 2$", "$m = 4$", "$m = 2$"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 1 \\\\ 1 & 2 & m \\end{pmatrix}$. Tìm m để ma trận $A$ KHÔNG khả nghịch.", opts: ["$m = 0$", "$m = 1$", "$m \\neq 0$", "$m \\neq 1$"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 3 & 1 \\\\ 3 & 5 & m \\end{pmatrix}$. Tìm m để ma trận $A$ KHÔNG khả nghịch.", opts: ["$m = 4$", "$m = 2$", "$m \\neq 4$", "$m \\neq 2$"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & -2 & 3 \\\\ -2 & 4 & -6 \\\\ 3 & -6 & 9 \\end{pmatrix}$. Tìm hạng của ma trận $A$.", opts: ["$\\text{rank}(A) = 1$", "$\\text{rank}(A) = 2$", "$\\text{rank}(A) = 3$", "$\\text{rank}(A) = 0$"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 6 \\\\ 3 & 6 & 10 \\end{pmatrix}$. Tìm hạng của ma trận $A$.", opts: ["$\\text{rank}(A) = 2$", "$\\text{rank}(A) = 1$", "$\\text{rank}(A) = 3$", "$\\text{rank}(A) = 0$"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & m-2 \\end{pmatrix}$. Tìm $m$ để hạng ma trận bằng 2.", opts: ["$m = 2$", "$m \\neq 2$", "$m = 0$", "$m = 1$"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 1 & 1 \\\\ 0 & m-1 & 2 \\\\ 0 & 0 & m-3 \\end{pmatrix}$. Tìm $m$ để hạng ma trận bằng 2.", opts: ["$m = 3$", "$m = 1$", "$m = 2$", "$m \\neq 3$"], ans: 0 },
+            { q: "Cho ma trận vuông $A$ cấp 3 thỏa mãn $\\det(A) = 2$. Tính định thức của ma trận nghịch đảo $A^{-1}$.", opts: ["$\\det(A^{-1}) = \\frac{1}{2}$", "$\\det(A^{-1}) = 2$", "$\\det(A^{-1}) = 8$", "$\\det(A^{-1}) = \\frac{1}{8}$"], ans: 0 },
+            { q: "Cho hai ma trận vuông cấp 3 khả nghịch $A$ và $B$ thỏa mãn $\\det(A) = 3$ và $\\det(B) = 2$. Tính định thức của ma trận $(AB)^{-1}$.", opts: ["$\\det((AB)^{-1}) = \\frac{1}{6}$", "$\\det((AB)^{-1}) = 6$", "$\\det((AB)^{-1}) = \\frac{1}{3}$", "$\\det((AB)^{-1}) = \\frac{1}{2}$"], ans: 0 },
+            { q: "Ma trận vuông $A$ khả nghịch khi và chỉ khi điều kiện nào sau đây được thỏa mãn?", opts: ["$\\det(A) \\neq 0$", "$\\det(A) = 0$", "$\\text{rank}(A) < n$", "Có ít nhất một dòng bằng không"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$. Tìm ma trận nghịch đảo $A^{-1}$.", opts: ["$A^{-1} = \\begin{pmatrix} 1.5 & -0.5 \\\\ -2 & 1 \\end{pmatrix}$", "$A^{-1} = \\begin{pmatrix} 3 & -1 \\\\ -4 & 2 \\end{pmatrix}$", "$A^{-1} = \\begin{pmatrix} 1.5 & -2 \\\\ -0.5 & 1 \\end{pmatrix}$", "Không tồn tại ma trận nghịch đảo"], ans: 0 },
+            { q: "Tìm hạng của ma trận bậc thang sau đây: $A = \\begin{pmatrix} 1 & 3 & -2 & 4 \\\\ 0 & 1 & 4 & 2 \\\\ 0 & 0 & 0 & 5 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}$.", opts: ["$\\text{rank}(A) = 3$", "$\\text{rank}(A) = 4$", "$\\text{rank}(A) = 2$", "$\\text{rank}(A) = 1$"], ans: 0 },
+            { q: "Giả sử ma trận vuông $A$ cấp $n$ có hạng bằng $n$. Phát biểu nào sau đây đúng?", opts: ["Hệ phương trình thuần nhất $AX = 0$ chỉ có nghiệm tầm thường", "Ma trận $A$ không khả nghịch", "$\\det(A) = 0$", "Hệ phương trình $AX = B$ luôn luôn vô nghiệm"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & m \\\\ 2 & 4 \\end{pmatrix}$. Tìm m để ma trận $A$ có hạng bằng 1.", opts: ["$m = 2$", "$m \\neq 2$", "$m = 4$", "$m = 0$"], ans: 0 },
+            { q: "Nếu thực hiện phép biến đổi sơ cấp dòng: Thay dòng 2 bằng tổng của dòng 2 và 3 lần dòng 1 trên ma trận $A$, hạng của ma trận sẽ thay đổi như thế nào?", opts: ["Hạng của ma trận không thay đổi", "Hạng tăng lên 3 đơn vị", "Hạng giảm đi tùy thuộc ma trận", "Ma trận trở thành vô định"], ans: 0 },
+            { q: "Cho $A$ và $B$ là hai ma trận vuông cùng cấp khả nghịch. Khẳng định nào sau đây là SAI?", opts: ["$(AB)^{-1} = A^{-1}B^{-1}$", "$(AB)^{-1} = B^{-1}A^{-1}$", "$\\det(AB) = \\det(A)\\det(B)$", "$\\text{rank}(AB) = \\text{rank}(A)$"], ans: 0 },
+            { q: "Cho ma trận $A$ cấp $3 \\times 4$. Hạng lớn nhất có thể của ma trận $A$ là bao nhiêu?", opts: ["3", "4", "7", "12"], ans: 0 },
+            { q: "Cho ma trận $A = \\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Định thức của $A$ bằng $-2$. Tìm định thức của ma trận $A^3$.", opts: ["$-8$", "$8$", "$-6$", "$6$"], ans: 0 },
+            { q: "Khi dùng phương pháp Gauss-Jordan để tìm ma trận nghịch đảo của $A$, ta biến đổi ma trận ghép $[A|I]$ về dạng nào?", opts: ["$[I|A^{-1}]$", "$[A^{-1}|I]$", "$[I|I]$", "$[A|A^{-1}]$"], ans: 0 }
+        ];
 
         let currentQuestions = [];
         let currentIndex = 0;
         let answers = {};
-        let quizMode = 'practice';
-        let timer = null;
         let timeCount = 0;
+        let timer = null;
         let autoNextTimer = null;
 
-        window.addEventListener('DOMContentLoaded', () => {
-            buildChapterSelectMenu();
-        });
-
-        function buildChapterSelectMenu() {
-            const container = document.getElementById('chapter-list-container');
-            container.innerHTML = '';
-            
-            Object.keys(RAW_DATA).forEach(key => {
-                const chapter = RAW_DATA[key];
-                const card = document.createElement('button');
-                card.className = "w-full text-left p-5 rounded-2xl border-2 border-slate-200 bg-white hover:border-blue-400 hover:bg-blue-50/50 transition-all flex items-center justify-between group shadow-sm";
-                card.onclick = () => startMode('practice', parseInt(key));
-                
-                card.innerHTML = `
-                    <div class="flex items-center space-x-4">
-                        <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-sm group-hover:bg-blue-500 group-hover:text-white transition-colors">
-                            ${key}
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-slate-800 text-sm md:text-base leading-snug">Chương ${key}: ${chapter.title}</h4>
-                            <p class="text-xs text-slate-400 font-medium">Tổng số câu hỏi: ${chapter.questions.length} câu</p>
-                        </div>
-                    </div>
-                    <i class="fa-solid fa-chevron-right text-slate-300 group-hover:translate-x-1 group-hover:text-blue-500 transition-all"></i>
-                `;
-                container.appendChild(card);
-            });
+        function shuffle(arr) {
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            return arr;
         }
 
-        function showChapterSelect() {
-            document.getElementById('home-screen').classList.add('hidden');
-            document.getElementById('chapter-screen').classList.remove('hidden');
-        }
-
-        function startMode(mode, targetChapterId = null) {
-            quizMode = mode;
+        function startMode() {
             currentIndex = 0;
             answers = {};
             timeCount = 0;
-            currentQuestions = [];
-            
-            if (mode === 'practice') {
-                RAW_DATA[targetChapterId].questions.forEach(q => {
-                    currentQuestions.push({...q, chapter: targetChapterId});
-                });
-            } else {
-                let all = [];
-                Object.keys(RAW_DATA).forEach(c => {
-                    RAW_DATA[c].questions.forEach(q => all.push({...q, chapter: c}));
-                });
-                currentQuestions = shuffleArray(all).slice(0, 20);
-            }
+
+            currentQuestions = RAW_DATA.map(q => {
+                const originalCorrectText = q.opts[q.ans];
+                const shuffledOpts = shuffle([...q.opts]);
+                return { ...q, opts: shuffledOpts, ans: shuffledOpts.indexOf(originalCorrectText) };
+            });
 
             document.getElementById('home-screen').classList.add('hidden');
-            document.getElementById('chapter-screen').classList.add('hidden');
             document.getElementById('quiz-area').classList.remove('hidden');
             document.getElementById('quiz-info').classList.remove('hidden');
-            document.getElementById('result-screen').classList.add('hidden');
             
             startTimer();
-            buildQuestionGrid();
-            renderQuestion();
-        }
-
-        function buildQuestionGrid() {
-            const gridContainer = document.getElementById('question-grid');
-            gridContainer.innerHTML = '';
-            
-            currentQuestions.forEach((_, idx) => {
-                const item = document.createElement('button');
-                item.id = `grid-node-${idx}`;
-                item.className = "w-full aspect-square border-2 border-slate-200 rounded-xl font-black text-xs transition-all flex items-center justify-center bg-white text-slate-400 hover:border-blue-400 hover:text-blue-500";
-                item.innerText = idx + 1;
-                item.onclick = () => jumpToQuestion(idx);
-                gridContainer.appendChild(item);
-            });
-            updateQuestionGridStatus();
-        }
-
-        function updateQuestionGridStatus() {
-            let answeredCount = 0;
-            currentQuestions.forEach((_, idx) => {
-                const node = document.getElementById(`grid-node-${idx}`);
-                if (!node) return;
-
-                node.classList.remove('btn-kzx', 'text-white', 'border-transparent', 'border-blue-500', 'bg-slate-100', 'text-slate-800');
-
-                if (answers[idx] !== undefined) {
-                    node.classList.add('btn-kzx', 'text-white', 'border-transparent');
-                    answeredCount++;
-                } else if (idx === currentIndex) {
-                    node.classList.add('border-blue-500', 'bg-slate-100', 'text-slate-800');
-                } else {
-                    node.classList.add('border-slate-200', 'bg-white', 'text-slate-400');
-                }
-            });
-
-            document.getElementById('grid-stats').innerText = `Đã làm: ${answeredCount}/${currentQuestions.length}`;
-        }
-
-        function jumpToQuestion(idx) {
-            clearTimeout(autoNextTimer);
-            currentIndex = idx;
+            buildGrid();
             renderQuestion();
         }
 
         function renderQuestion() {
             const q = currentQuestions[currentIndex];
-            document.getElementById('question-tag').innerText = `CHƯƠNG ${q.chapter} - CÂU ${currentIndex + 1}`;
+            document.getElementById('question-tag').innerText = `CHƯƠNG 2 - CÂU ${currentIndex + 1}`;
             document.getElementById('question-content').innerHTML = q.q;
-            
             const container = document.getElementById('options-container');
             container.innerHTML = '';
             const selected = answers[currentIndex];
 
             q.opts.forEach((opt, idx) => {
                 const btn = document.createElement('button');
-                btn.className = "option-btn w-full text-left p-5 rounded-2xl flex items-center group relative overflow-hidden text-sm";
+                btn.className = "option-btn w-full text-left p-5 flex items-center group relative overflow-hidden";
                 if (selected !== undefined) {
                     if (idx === q.ans) btn.classList.add('correct-anim');
                     else if (idx === selected) btn.classList.add('wrong-anim');
@@ -361,20 +170,18 @@
                     btn.disabled = true;
                 }
                 btn.onclick = () => handleSelect(idx);
-                btn.innerHTML = `
-                    <span class="w-7 h-7 rounded-lg bg-slate-100 flex items-center justify-center mr-4 text-[10px] font-black text-slate-400 group-hover:bg-blue-500 group-hover:text-white transition-all uppercase">${String.fromCharCode(65+idx)}</span>
-                    <span class="font-bold flex-1">${opt}</span>
-                `;
+                btn.innerHTML = `<span class="w-7 h-7 rounded-lg bg-slate-100 flex items-center justify-center mr-4 text-[10px] font-black text-slate-400 group-hover:bg-blue-500 group-hover:text-white uppercase">${String.fromCharCode(65+idx)}</span><span class="font-bold flex-1 text-sm">${opt}</span>`;
                 container.appendChild(btn);
             });
 
             const prog = ((currentIndex + 1) / currentQuestions.length) * 100;
             document.getElementById('progress-bar').style.width = prog + '%';
             document.getElementById('progress-text').innerText = `${currentIndex + 1} / ${currentQuestions.length}`;
+            
             document.getElementById('btn-prev').disabled = currentIndex === 0;
             document.getElementById('btn-next').innerText = currentIndex === currentQuestions.length - 1 ? 'Nộp Bài' : 'Câu Tiếp';
             
-            updateQuestionGridStatus();
+            updateGrid();
             renderMath();
         }
 
@@ -383,41 +190,56 @@
             answers[currentIndex] = idx;
             renderQuestion();
             const isCorrect = idx === currentQuestions[currentIndex].ans;
-            clearTimeout(autoNextTimer);
             autoNextTimer = setTimeout(() => {
                 if (currentIndex < currentQuestions.length - 1) navigateQuestion(1);
-                else showFinalResult();
+                else showResult();
             }, isCorrect ? 1000 : 2500);
         }
 
         function navigateQuestion(dir) {
             clearTimeout(autoNextTimer);
             currentIndex += dir;
-            if (currentIndex >= currentQuestions.length) showFinalResult();
+            if (currentIndex >= currentQuestions.length) showResult();
             else renderQuestion();
         }
 
-        function goHome() {
-            clearTimeout(autoNextTimer);
-            clearInterval(timer);
-            document.getElementById('home-screen').classList.remove('hidden');
-            document.getElementById('chapter-screen').classList.add('hidden');
-            document.getElementById('quiz-area').classList.add('hidden');
-            document.getElementById('quiz-info').classList.add('hidden');
-            document.getElementById('result-screen').classList.add('hidden');
+        function buildGrid() {
+            const grid = document.getElementById('question-grid');
+            grid.innerHTML = '';
+            currentQuestions.forEach((_, idx) => {
+                const btn = document.createElement('button');
+                btn.id = `node-${idx}`;
+                btn.className = "w-full aspect-square border-2 rounded-xl text-xs font-black transition-all flex items-center justify-center bg-white text-slate-400";
+                btn.innerText = idx + 1;
+                btn.onclick = () => { currentIndex = idx; renderQuestion(); };
+                grid.appendChild(btn);
+            });
         }
 
+        function updateGrid() {
+            currentQuestions.forEach((_, idx) => {
+                const node = document.getElementById(`node-${idx}`);
+                if (!node) return;
+                node.classList.remove('btn-kzx', 'text-white', 'border-blue-500');
+                if (answers[idx] !== undefined) node.classList.add('btn-kzx', 'text-white');
+                else if (idx === currentIndex) node.classList.add('border-blue-500');
+            });
+            let done = Object.keys(answers).length;
+            document.getElementById('grid-stats').innerText = `${done}/${currentQuestions.length}`;
+        }
+
+        function goHome() { location.reload(); }
+        
         function startTimer() {
-            clearInterval(timer);
             timer = setInterval(() => {
                 timeCount++;
-                const m = Math.floor(timeCount / 60).toString().padStart(2, '0');
-                const s = (timeCount % 60).toString().padStart(2, '0');
+                const m = Math.floor(timeCount/60).toString().padStart(2,'0');
+                const s = (timeCount%60).toString().padStart(2,'0');
                 document.getElementById('timer-display').innerText = `${m}:${s}`;
             }, 1000);
         }
 
-        function showFinalResult() {
+        function showResult() {
             clearInterval(timer);
             document.getElementById('quiz-area').classList.add('hidden');
             document.getElementById('result-screen').classList.remove('hidden');
@@ -426,14 +248,6 @@
             document.getElementById('res-correct').innerText = correct;
             document.getElementById('res-wrong').innerText = currentQuestions.length - correct;
             document.getElementById('res-points').innerText = correct * 2;
-        }
-
-        function shuffleArray(arr) {
-            for (let i = arr.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [arr[i], arr[j]] = [arr[j], arr[i]];
-            }
-            return arr;
         }
 
         function renderMath() {
